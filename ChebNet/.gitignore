@@ -1,0 +1,99 @@
+# Python默认忽略项
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+ENV/
+*.venv
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+# *.ipynb
+# !empty.ipynb
+
+# 数据文件 - 人工智能项目常有的大型数据集
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+*.json
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+!*.sample.csv  # 保留示例数据
+
+# 模型文件 - 训练好的模型通常很大
+models/
+*.model
+*.pt
+*.pth
+*.ckpt
+*.pb
+*.onnx
+*.joblib
+
+# 日志和输出
+logs/
+*.log
+output/
+results/
+
+# 操作系统相关
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE相关
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+*.idea/
+*.project
+*.c9/
+*.settings/
+*.launch
+
+# 配置文件和密钥
+*.env
+*.ini
+*.conf
+*.cfg
+!setup.cfg
+!tox.ini
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+    
